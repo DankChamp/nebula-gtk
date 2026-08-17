@@ -61,7 +61,7 @@ jobs:
       - name: Cache cargo
         uses: Swatinem/rust-cache@v2
       - run: cargo build --locked --release --bin nebula-gtk
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: nebula-gtk
           path: target/release/nebula-gtk
